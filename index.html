@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Yatin Jain - Software Engineer & Full-Stack Developer specializing in Python, Django, Next.js, and PostgreSQL.">
   <meta name="keywords" content="Yatin Jain, Software Engineer, Full-Stack Developer, Backend Developer, Python, Django, Next.js, PostgreSQL">
   <meta name="author" content="Yatin Jain">
   <meta name="theme-color" content="#ffffff">
 
   <title>Yatin Jain | Software Engineer & Full-Stack Developer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230284c7'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='monospace' font-weight='bold' font-size='28'>YJ</text></svg>">
   
   <!-- Inter & Fira Code Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,6 +67,10 @@
               <span class="nav-link-content"><i class="fa-solid fa-layer-group mobile-icon"></i> <span>Skills</span></span>
               <i class="fa-solid fa-chevron-right nav-arrow mobile-only"></i>
             </a>
+            <a href="#badges" class="nav-link" role="menuitem">
+              <span class="nav-link-content"><i class="fa-solid fa-medal mobile-icon"></i> <span>Badges</span></span>
+              <i class="fa-solid fa-chevron-right nav-arrow mobile-only"></i>
+            </a>
             <a href="#resume" class="nav-link" role="menuitem">
               <span class="nav-link-content"><i class="fa-solid fa-file-lines mobile-icon"></i> <span>Resume</span></span>
               <i class="fa-solid fa-chevron-right nav-arrow mobile-only"></i>
@@ -99,6 +104,7 @@
         </div>
       </div>
     </nav>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
   </header>
 
   <!-- MAIN CONTENT -->
@@ -117,8 +123,8 @@
           </h1>
 
           <h2 class="hero-subtitle">
-            Software Engineer <span class="typewriter-separator">•</span> 
-            <span id="typewriter" class="typewriter-text">Full-Stack & Backend Developer</span><span class="typewriter-cursor">|</span>
+            <span class="subtitle-role">Software Engineer</span> <span class="typewriter-separator" aria-hidden="true">•</span> 
+            <span class="typewriter-wrap"><span id="typewriter" class="typewriter-text">Full-Stack & Backend Developer</span><span class="typewriter-cursor">|</span></span>
           </h2>
 
           <p class="hero-desc">
@@ -285,6 +291,18 @@
                 </div>
                 <a href="certificates/physics_wallah_certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-doc-link" title="View Physics Wallah Certificate">
                   <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </li>
+              <li>
+                <div class="cert-main">
+                  <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+                  <div class="cert-details">
+                    <strong>Google Cloud Skill Badges (16 Badges)</strong>
+                    <span>Diamond League • 18,354 Points</span>
+                  </div>
+                </div>
+                <a href="#badges" class="cert-doc-link" title="Jump to 16 Google Cloud Skill Badges">
+                  <i class="fa-solid fa-arrow-down"></i>
                 </a>
               </li>
             </ul>
@@ -708,8 +726,183 @@
       </div>
     </section>
 
+    <!-- GOOGLE CLOUD SKILL BADGES SECTION -->
+    <section class="section" id="badges">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Cloud Credentials</span>
+          <h2 class="section-title">Google Cloud Skill Badges</h2>
+          <p class="section-desc">16 verified Google Cloud hands-on labs &amp; skill badges earned on Google Cloud Skills Boost.</p>
+        </div>
+
+        <div class="badges-summary-bar">
+          <div class="badges-profile-stats">
+            <span class="badge-stat-pill"><i class="fa-brands fa-google"></i> Diamond League</span>
+            <span class="badge-stat-pill"><i class="fa-solid fa-medal"></i> 16 Earned Badges</span>
+            <span class="badge-stat-pill"><i class="fa-solid fa-bolt"></i> 18,354 Points</span>
+          </div>
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Public Profile
+          </a>
+        </div>
+
+        <div class="badges-filter-bar" role="tablist" aria-label="Filter Google Cloud badges">
+          <button type="button" class="badge-filter-btn active" data-filter="all" role="tab" aria-selected="true">All (16)</button>
+          <button type="button" class="badge-filter-btn" data-filter="infra" role="tab" aria-selected="false">Infrastructure (7)</button>
+          <button type="button" class="badge-filter-btn" data-filter="devops" role="tab" aria-selected="false">Networking &amp; DevOps (7)</button>
+          <button type="button" class="badge-filter-btn" data-filter="ai" role="tab" aria-selected="false">AI, ML &amp; Data (2)</button>
+        </div>
+
+        <div class="badges-grid" id="badges-grid">
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19311074" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/oXE6tGOC%2BjXO0gH2rCybiHbr7UOJ8zKrjOzLzxT9wiA%3D" alt="Elastic Google Cloud Infrastructure: Scaling and Automation badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Elastic Google Cloud Infrastructure: Scaling and Automation</h3>
+            <span class="gc-badge-date">Earned Oct 19, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19287487" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/HPtjPjHuWp197QQiSmfshQL2uNxmxDCHjWps43o10Cg%3D" alt="Getting Started with Google Kubernetes Engine badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Getting Started with Google Kubernetes Engine</h3>
+            <span class="gc-badge-date">Earned Oct 19, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19246145" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/V5hy7oPDiKov68Q4kTcuuA%2BMHNMX3Z0my4mncKPPGvY%3D" alt="Build Infrastructure with Terraform on Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Build Infrastructure with Terraform on Google Cloud</h3>
+            <span class="gc-badge-date">Earned Oct 17, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19244792" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/1W491MLsCade2Tehi6mQSwcQz3XfbGpJNTGHAhlvHdU%3D" alt="Develop Your Google Cloud Network badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Develop Your Google Cloud Network</h3>
+            <span class="gc-badge-date">Earned Oct 17, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19119315" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/vEdK4bTRKwgNOlf8ey69JKlKZnKc%2BuDIggKQ204r1Ss%3D" alt="Essential Google Cloud Infrastructure: Core Services badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Essential Google Cloud Infrastructure: Core Services</h3>
+            <span class="gc-badge-date">Earned Oct 13, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19111945" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/hKI2ls27kceMyQqOn%2F%2BqTkzmlFER5bTjckH9zo847sI%3D" alt="Essential Google Cloud Infrastructure: Foundation badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Essential Google Cloud Infrastructure: Foundation</h3>
+            <span class="gc-badge-date">Earned Oct 13, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/19107495" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/yRip3NtLCP%2B5Sp77zf9QQxwG0kUYUjSEtYEK4b2WAts%3D" alt="Google Cloud Fundamentals: Core Infrastructure badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Google Cloud Fundamentals: Core Infrastructure</h3>
+            <span class="gc-badge-date">Earned Oct 13, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/18911417" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/YzvzRkygR0nzMDBebrJQNR07WR%2BjvT23u5GwkxnDl%2BE%3D" alt="Build a Certification Study Guide: ACE Exam Prep badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Build a Certification Study Guide: ACE Exam Prep</h3>
+            <span class="gc-badge-date">Earned Oct 7, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14656031" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="ai">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/8dZloEvnwoUFrdr8CBR2i%2BrTO%2BGNdZuPXg8HiU4DLwE%3D" alt="Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud</h3>
+            <span class="gc-badge-date">Earned Apr 8, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14648592" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="ai">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/zZCnsntMHdWgiYX5%2FyahKKop57xZgXYoQCjZsLLNVC4%3D" alt="Prepare Data for ML APIs on Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Prepare Data for ML APIs on Google Cloud</h3>
+            <span class="gc-badge-date">Earned Apr 7, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14648279" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/GyZSP0weY7EGS%2B1vqP6iIxX4Ha2N%2B3Eqtes%2FE4PfVyg%3D" alt="Set Up an App Dev Environment on Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Set Up an App Dev Environment on Google Cloud</h3>
+            <span class="gc-badge-date">Earned Apr 7, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14500719" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/iSYR6VYwTThdX1gWXV9xN9NiwGeNqW65BAtCXgYAxGU%3D" alt="Build a Secure Google Cloud Network badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Build a Secure Google Cloud Network</h3>
+            <span class="gc-badge-date">Earned Mar 31, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14399447" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/O%2BUe1xXu46e%2ByFUgcqTBv9siZuDhaelyqyBtltnwA4E%3D" alt="Implementing Cloud Load Balancing for Compute Engine badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Implementing Cloud Load Balancing for Compute Engine</h3>
+            <span class="gc-badge-date">Earned Mar 23, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14373623" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="devops">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/EVj59mfyRbLF94j43cuVDG%2F8uDEtPx%2FBks80Opbn%2BZ4%3D" alt="Google Cloud Computing Foundations: Networking & Security in Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Google Cloud Computing Foundations: Networking &amp; Security in Google Cloud</h3>
+            <span class="gc-badge-date">Earned Mar 20, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14373002" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/xjpySMXxXBS%2Br6k9VPyeTKS5%2BqsxsoXXocGxagmj9LE%3D" alt="Google Cloud Computing Foundations: Infrastructure in Google Cloud badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Google Cloud Computing Foundations: Infrastructure in Google Cloud</h3>
+            <span class="gc-badge-date">Earned Mar 20, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.skills.google/public_profiles/9d3c2c9e-e3ba-4650-a899-5d14ce45165a/badges/14370819" target="_blank" rel="noopener noreferrer" class="gc-badge-card" data-category="infra">
+            <div class="gc-badge-img-wrap">
+              <img src="https://cdn.qwiklabs.com/mC0lo7QHj9y4PRCcKOLzaoXjJS7JLbq9kSO2oiB1RAA%3D" alt="Google Cloud Computing Foundations: Cloud Computing Fundamentals badge" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <h3 class="gc-badge-title">Google Cloud Computing Foundations: Cloud Computing Fundamentals</h3>
+            <span class="gc-badge-date">Earned Mar 20, 2025</span>
+            <span class="gc-badge-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- RESUME SECTION -->
-    <section class="section" id="resume">
+    <section class="section bg-alt" id="resume">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Official Document</span>
@@ -745,7 +938,7 @@
     </section>
 
     <!-- CONTACT SECTION -->
-    <section class="section bg-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Get in Touch</span>

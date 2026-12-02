@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   ThemeManager.init();
   Navigation.init();
   Typewriter.init();
+  BadgesFilter.init();
   BackToTop.init();
   VisitorTracker.init();
 });
@@ -70,8 +71,10 @@ const Navigation = (() => {
   const navbar = document.getElementById('navbar');
   const mobileToggle = document.getElementById('mobile-toggle');
   const navMenu = document.getElementById('nav-menu');
+  const navBackdrop = document.getElementById('nav-backdrop');
   const navLinks = document.querySelectorAll('.nav-link[href^="#"], .dock-item[href^="#"]');
   const sections = document.querySelectorAll('section[id]');
+  const MOBILE_BREAKPOINT = 820;
 
   function init() {
     initScrollSpy();
@@ -96,15 +99,31 @@ const Navigation = (() => {
     }, { passive: true });
   }
 
+  function setMenuState(isOpen) {
+    if (!navMenu || !mobileToggle) return;
+    navMenu.classList.toggle('open', isOpen);
+    navBackdrop?.classList.toggle('visible', isOpen);
+    document.body.classList.toggle('menu-open', isOpen);
+    mobileToggle.setAttribute('aria-expanded', String(isOpen));
+    mobileToggle.setAttribute('title', isOpen ? 'Close Menu' : 'Open Menu');
+    mobileToggle.setAttribute('aria-label', isOpen ? 'Close mobile navigation' : 'Open mobile navigation');
+    mobileToggle.innerHTML = isOpen
+      ? '<i class="fa-solid fa-xmark"></i>'
+      : '<i class="fa-solid fa-bars"></i>';
+  }
+
   function initMobileMenu() {
     if (!mobileToggle || !navMenu) return;
 
-    mobileToggle.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('open');
-      mobileToggle.setAttribute('aria-expanded', String(isOpen));
-      mobileToggle.innerHTML = isOpen
-        ? '<i class="fa-solid fa-xmark"></i>'
-        : '<i class="fa-solid fa-bars"></i>';
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !navMenu.classList.contains('open');
+      setMenuState(willOpen);
+    });
+
+    // Close when backdrop is clicked
+    navBackdrop?.addEventListener('click', () => {
+      closeMobileMenu();
     });
 
     // Close when a nav link is clicked
@@ -127,15 +146,18 @@ const Navigation = (() => {
         closeMobileMenu();
       }
     });
+
+    // Close mobile menu if resized to desktop/laptop viewport
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > MOBILE_BREAKPOINT) {
+        closeMobileMenu();
+      }
+    }, { passive: true });
   }
 
   function closeMobileMenu() {
     if (navMenu?.classList.contains('open')) {
-      navMenu.classList.remove('open');
-      mobileToggle?.setAttribute('aria-expanded', 'false');
-      if (mobileToggle) {
-        mobileToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
-      }
+      setMenuState(false);
     }
   }
 
@@ -221,7 +243,38 @@ const Typewriter = (() => {
 })();
 
 // ============================================================================
-// 5. BACK TO TOP CONTROLLER
+// 5. GOOGLE CLOUD BADGES FILTER
+// ============================================================================
+const BadgesFilter = (() => {
+  function init() {
+    const filterBtns = document.querySelectorAll('.badge-filter-btn');
+    const badgeCards = document.querySelectorAll('.gc-badge-card');
+    if (!filterBtns.length || !badgeCards.length) return;
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter') || 'all';
+
+        filterBtns.forEach(b => {
+          const isActive = b === btn;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-selected', String(isActive));
+        });
+
+        badgeCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const shouldShow = filter === 'all' || category === filter;
+          card.classList.toggle('hidden', !shouldShow);
+        });
+      });
+    });
+  }
+
+  return { init };
+})();
+
+// ============================================================================
+// 6. BACK TO TOP CONTROLLER
 // ============================================================================
 const BackToTop = (() => {
   const btn = document.getElementById('back-to-top');
@@ -534,6 +587,7 @@ const VisitorTracker = (() => {
     // Display banner after slight delay
     setTimeout(() => {
       banner.classList.add('visible');
+      document.body.classList.add('has-cookie-toast');
     }, 1200);
 
     const acceptBtn = document.getElementById('cookie-accept-btn');
@@ -541,6 +595,7 @@ const VisitorTracker = (() => {
 
     function dismissBanner() {
       banner.classList.remove('visible');
+      document.body.classList.remove('has-cookie-toast');
       setTimeout(() => {
         banner.style.display = 'none';
       }, 350);
